@@ -30,3 +30,5 @@ This wiki is the pause-friendly index. Update after every merge and major Ryan d
 - [[Terminology]]
 
 Mirrored from [`docs/README.md`](https://github.com/rodeostar219/Property-Book-App/blob/main/docs/README.md) on `main`.
+
+<!-- published from docs/ on main -->
